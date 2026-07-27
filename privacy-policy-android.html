@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策 · Privacy Policy — 值班行事曆（Android）</title>
+<style>
+  :root{ --bg:#0b0b0f; --card:#16161c; --ink:#f2f2f7; --muted:#9a9aa2; --line:#2c2c33; --accent:#7c88f0; }
+  @media (prefers-color-scheme: light){ :root{ --bg:#f4f4f6; --card:#fff; --ink:#141416; --muted:#666; --line:#e0e0e4; } }
+  *{box-sizing:border-box}
+  body{margin:0;padding:32px 18px 64px;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif;line-height:1.7;font-size:15px}
+  .wrap{max-width:760px;margin:0 auto}
+  h1{font-size:23px;margin:0 0 2px} h2{font-size:17px;margin:28px 0 8px;color:var(--accent)}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+  .lede{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:16px 0}
+  ul{padding-left:20px} li{margin:4px 0}
+  hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+  code{background:var(--card);padding:1px 6px;border-radius:5px;font-size:13px}
+  a{color:var(--accent)}
+  .foot{color:var(--muted);font-size:12.5px;margin-top:28px}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;margin:10px 0}
+  th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>隱私權政策</h1>
+  <div class="meta">值班行事曆（Shift Calendar）· Android 版 · 生效日：2026-07-28</div>
+
+  <div class="lede">
+    <b>這個 App 不蒐集你的任何資料。</b>你輸入的所有內容都只留在你自己的裝置上。
+    沒有帳號、沒有登入、沒有廣告、沒有分析追蹤，開發者手上不持有你的任何資料。
+  </div>
+
+  <h2>這是什麼</h2>
+  <p>
+    值班行事曆是 Kaijie Lin 個人開發的<b>非官方</b>工具，供輪班工作者推算自己的班表、
+    試算請假時數與相關成本。與任何公司、機關均無隸屬、代理、授權或合作關係，亦未經其審核或背書。
+    所有推算結果僅供個人參考，<b>請一律以你所屬單位公告的正式班表與人事規定為準</b>。
+  </p>
+
+  <h2>我們蒐集哪些資料</h2>
+  <p>
+    <b>不蒐集。</b>你的班別、請假／受訓／出差紀錄、時薪、通勤地址等，全部只存在你的裝置本機。
+    開發者沒有伺服器可以接收這些資料，也無從查看。
+  </p>
+
+  <h2>App 要求哪些權限</h2>
+  <p>以下是安裝時實際宣告的<b>全部</b>權限（含相依函式庫帶入的）。逐項說明用途：</p>
+  <table>
+    <tr><th>權限</th><th>用途</th></tr>
+    <tr><td><code>POST_NOTIFICATIONS</code></td><td>顯示班別提醒（本機通知）。可拒絕，只會少掉提醒。</td></tr>
+    <tr><td><code>INTERNET</code></td><td><b>只在你按下「從政府開放資料更新」時使用</b>，見下節。</td></tr>
+    <tr><td><code>ACCESS_NETWORK_STATE</code></td><td>排程函式庫（AndroidX WorkManager）帶入，用於判斷是否適合執行工作。</td></tr>
+    <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>重開機後重新排定尚未發送的提醒。</td></tr>
+    <tr><td><code>WAKE_LOCK</code></td><td>排程函式庫帶入，確保提醒能準時送出。</td></tr>
+    <tr><td><code>FOREGROUND_SERVICE</code></td><td>排程函式庫帶入。本 App 不會長駐前景服務。</td></tr>
+  </table>
+  <p>
+    <b>沒有</b>位置、相機、麥克風、通訊錄、簡訊、檔案全域存取等權限。
+  </p>
+
+  <h2>App 什麼時候會連網</h2>
+  <p>
+    <b>只有一種情況：你在「設定 → 辦公日曆表」按下「從政府開放資料更新」時。</b>
+    按下後，App 會連到政府資料開放平臺（<code>data.gov.tw</code>）下載公開的
+    「政府行政機關辦公日曆表」，用來換算加班費所需的每月工時。
+  </p>
+  <ul>
+    <li>這個請求<b>不帶任何你的資料</b>——沒有帳號、沒有識別碼、沒有你輸入的內容。</li>
+    <li>與造訪任何公開網站一樣，對方伺服器會看到你的 IP 位址與時間；那份紀錄由該平臺依其政策保管。</li>
+    <li><b>沒有背景更新、沒有啟動時自動檢查。</b>不按就不會連。</li>
+  </ul>
+
+  <h2>系統備份</h2>
+  <p>
+    本 App 允許 Android 的自動備份（<code>allowBackup</code>）。若你在裝置上開啟了
+    Google 自動備份，系統會把本 App 的資料<b>連同其他 App 一併備份到你自己的 Google 帳號</b>。
+    那份備份由 Google 依其隱私權政策保管，<b>不經過開發者</b>。
+    不想備份可在 Android 的「設定 → Google → 備份」中關閉。
+  </p>
+
+  <h2>你主動觸發的動作</h2>
+  <p>下列動作會讓檔案離開裝置，但<b>去哪裡由你決定</b>，開發者不經手：</p>
+  <ul>
+    <li>匯出行事曆檔（.ics），再透過分享送到你選擇的對象。</li>
+    <li>備份／還原：把資料存成檔案放到你選的位置。</li>
+    <li>按「導航」時，App 只是用你填的地址開啟你裝置上的地圖 App。
+        <b>本 App 不讀取、不蒐集、不傳送你的位置</b>（也沒有位置權限）。</li>
+    <li>開啟外部網站連結時，交給你的瀏覽器處理。</li>
+  </ul>
+
+  <h2>通知</h2>
+  <p>
+    班別提醒是<b>本機通知</b>，由你的裝置在本地排程與顯示，內容不會離開裝置。
+    你可以隨時在 App 內或系統設定關閉。
+  </p>
+
+  <h2>第三方</h2>
+  <p>
+    沒有第三方 SDK、沒有廣告網路、沒有分析工具
+    （Google Analytics、Firebase、Crashlytics 等一律沒有）。
+    唯一的第三方相依是 AndroidX（Jetpack）函式庫，它們不蒐集或傳送你的資料。
+  </p>
+
+  <h2>資料保存與刪除</h2>
+  <ul>
+    <li><b>開發者手上不持有你的任何資料</b>，因此沒有可供查詢或刪除的伺服器紀錄。</li>
+    <li>裝置上的資料<b>保存到你自行清除或移除 App 為止</b>。</li>
+    <li>可在 Android 的「設定 → 應用程式 → 值班行事曆 → 儲存空間 → 清除資料」一次清空，
+        或在 App 的「紀錄」中刪除單筆。</li>
+    <li>若你開啟過 Google 自動備份，備份中的副本需依 Google 的方式管理（見上節）。</li>
+    <li>如需查詢、更正或刪除任何與你有關的資料，或對本工具有任何疑問，
+        請來信 <a href="mailto:kevin.lin.49361128@gmail.com">kevin.lin.49361128@gmail.com</a>，
+        我會在 <b>30 日內</b>回覆。</li>
+  </ul>
+
+  <h2>兒童</h2>
+  <p>本 App 不針對兒童，也不蒐集任何人的個人資料。</p>
+
+  <h2>政策變更</h2>
+  <p>若日後有變更，會更新本頁的生效日；重大變更會在 App 內或商店頁一併說明。</p>
+
+  <hr>
+
+  <h2>Privacy Policy (English)</h2>
+  <p>
+    <b>This app collects no data about you.</b> Everything you enter stays on your own device.
+    There are no accounts, no ads and no analytics, and the developer holds none of your data.
+  </p>
+  <p>
+    Shift Calendar is an unofficial personal project by Kaijie Lin, for shift workers to work out
+    their own rota and estimate leave hours and costs. It is not affiliated with, endorsed by or
+    authorised by any company or authority. Always defer to the official roster and HR rules issued
+    by your own unit.
+  </p>
+  <p>
+    <b>Permissions declared:</b> <code>POST_NOTIFICATIONS</code> (shift reminders),
+    <code>INTERNET</code> (only when you tap “Update from open data”),
+    and <code>ACCESS_NETWORK_STATE</code>, <code>RECEIVE_BOOT_COMPLETED</code>,
+    <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>, which come from the AndroidX
+    scheduling library and are used to deliver reminders reliably. There is no location, camera,
+    microphone, contacts, SMS or broad file access.
+  </p>
+  <p>
+    <b>The app connects to the network in one situation only:</b> when you tap “Update from open data”
+    under Settings → Government working calendar. It downloads the public government working-calendar
+    file from <code>data.gov.tw</code>, needed to convert regular monthly hours for overtime pay.
+    That request carries none of your data. There is no background updating and no check at launch.
+  </p>
+  <p>
+    This app allows Android auto-backup. If you have Google backup switched on, the system backs this
+    app’s data up to your own Google account along with your other apps. That copy is held by Google
+    under its own privacy policy and never passes through the developer.
+  </p>
+  <p>
+    <b>Retention and deletion:</b> the developer holds no server records to delete. Data on your device
+    is kept until you clear it or remove the app. You can clear everything under
+    Settings → Apps → Shift Calendar → Storage → Clear data, or delete individual records in the app.
+    For any request or question, email
+    <a href="mailto:kevin.lin.49361128@gmail.com">kevin.lin.49361128@gmail.com</a> — replies within 30 days.
+  </p>
+
+  <div class="foot">
+    © 2026 Kaijie Lin · 非官方個人工具，與任何公司無關。<br>
+    iOS 版的權限模型與備份行為不同，請見
+    <a href="privacy-policy.html">iOS 版隱私權政策</a>。
+  </div>
+
+</div>
+</body>
+</html>
